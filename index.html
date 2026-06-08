@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Henry Araya.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Comfortaa:700" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="loading">
+        <div id="spinner"></div>
+    </div>
+    <div id="header" class="animated slideInDown" style="animation-delay:1.8s;">
+        <div id="title">Henry Araya.</div><br>
+        <div id="links">
+            <a href="#skills">Habilidades</a>
+            <a href="#work" style="margin:0px 60px;">Experiencia</a>
+            <a href="#contact">Contacto</a>
+        </div>
+    </div>
+
+    <center>
+    <div id="middle">
+        <div id="tagline" class="animated zoomIn" style="animation-delay:1.8s;">
+            Gestor de Mantenimiento &amp; Software Deployment<br>
+            App Support | Operations &amp; Security<br>
+            <button class="btn_one" onclick="document.getElementById('work').scrollIntoView()">ver experiencia</button>
+        </div>
+    </div>
+    </center>
+
+    <div id="portfolio">
+        <div id="skills">
+            <h1>Habilidades.</h1>
+            <div>
+                <p><strong>Automatización y Operaciones:</strong> Ansible, Playbooks, RPA (Gestión de Bots), Gestión de Cambios RFC, Despliegues en DataPower y Broker, Pipelines Jenkins, Mantenimiento Preventivo y Correctivo.</p>
+                <p><strong>Monitoreo:</strong> New Relic, Dynatrace, Grafana, Splunk, BMC Control-M, CyberArk, Jenkins, ServiceNow, Icinga, Genesys Cloud.</p>
+                <p><strong>Ciberseguridad:</strong> Pentesting, Incident Response, SIEM, Firewalls, Nmap, SQL Injection, LFI, RCE, ARP Spoofing, Escalamiento de Privilegios, CyberArk, Symantec Endpoint Protection.</p>
+                <p><strong>Cloud &amp; DevOps:</strong> Google Cloud, Microsoft Azure, Oracle Cloud, IBM Cloud, CI/CD, IaaS, PaaS, SaaS.</p>
+                <p><strong>Lenguajes:</strong> Python, JavaScript, Bash/Linux, SQL, HTML5, CSS, GitHub.</p>
+                <p><strong>Bases de Datos:</strong> SQL Server, Oracle Database, MongoDB, AS/400.</p>
+                <p><strong>Sistemas Operativos:</strong> Linux, Unix, Windows Server, macOS, VMware, VirtualBox.</p>
+                <p><strong>Ofimática:</strong> Excel, Word, PowerPoint, Teams, Outlook, Active Directory.</p>
+                <p><strong>Idiomas:</strong> Español nativo · Inglés B2.</p>
+            </div>
+        </div>
+
+        <div id="work">
+            <h1>Experiencia.</h1>
+
+            <div class="project">
+                <h2>Gestor de Mantenimiento y Deployment</h2>
+                <div><strong>BAC Credomatic (Outsourcing CMA) | Enero 2026 – Actualidad</strong><br><br>
+                Especialista en la operación, mantenimiento y automatización de sistemas empresariales, integrando entornos legacy (AS/400 – IBM i) con herramientas modernas como RPA y Ansible.<br><br>
+                <strong>AS/400:</strong> Mantenimiento preventivo/correctivo, despliegues en producción y pruebas, monitoreo de jobs y colas de trabajo.<br>
+                <strong>Jenkins:</strong> Pipelines CI/CD, despliegues en DataPower y Broker, monitoreo de ejecuciones.<br>
+                <strong>Ansible:</strong> Playbooks, automatización vía RFC en ServiceNow, integración CI/CD.</div>
+                <button class="btn_one" onclick="window.open('https://www.linkedin.com/in/haraya1001','_blank')">LinkedIn</button>
+            </div>
+
+            <div class="project">
+                <h2>NOC Administrador y Soporte de Aplicaciones</h2>
+                <div><strong>BAC Credomatic (Outsourcing CMA) | Julio 2019 – Diciembre 2025</strong><br><br>
+                Monitoreo de servicios de pagos y transferencias (New Relic), supervisión Host to Host, planilla y E-commerce. Mantenimiento de respaldos en más de 20 servidores AS400. Coordinación de mantenimientos críticos con equipos regionales.<br><br>
+                <strong>Herramientas:</strong> Gridshield, New Relic, Grafana, Splunk, Icinga, Dynatrace, Jenkins, Google Cloud, Azure, BMC Control-M, CyberArk, ServiceNow.</div>
+            </div>
+
+            <div class="project">
+                <h2>Soporte Técnico y de Aplicaciones</h2>
+                <div><strong>AstraZeneca (Outsourcing CMA) | Septiembre 2016 – Agosto 2019</strong><br><br>
+                Soporte a más de 500 equipos corporativos. Administración de servidores Azure y UPS. Gestión de base de datos de proveedores. Inducción de nuevos ingresos.</div>
+            </div>
+
+            <div class="project">
+                <h2>Práctica Profesional INA</h2>
+                <div><strong>Municipalidad de Miramar | Junio 2016 – Agosto 2016</strong><br><br>
+                Soporte técnico a equipos de oficina, registro de usuarios, mantenimiento de equipos de cómputo.</div>
+            </div>
+
+            <div class="project">
+                <h2>Educación</h2>
+                <div>
+                    <strong>Ingeniería en Ciberseguridad</strong> – Universidad Fidélitas (En curso, 50%)<br><br>
+                    <strong>Certificaciones destacadas:</strong> IBM Cybersecurity Analyst Professional, Cisco CCNA I y II, Cisco Enterprise Networking Security &amp; Automation, Linux Fundamentals + Linux 2, Oracle Cloud Foundations Associate, Scrum Fundamentals Certified, Python Fundamentals 1 y 2, HP LIFE (Data Science, Comunicación Empresarial, Liderazgo Efectivo).
+                </div>
+            </div>
+        </div>
+
+        <div id="contact">
+            <h1>Contacto.</h1>
+            <form>
+                <input type="text" placeholder="nombre" required>
+                <input type="email" placeholder="correo" required><br>
+                <textarea placeholder="mensaje" required rows="5"></textarea><br>
+                <button class="btn_one" type="button" onclick="window.location.href='mailto:jobsharaya@gmail.com'">enviar</button>
+            </form>
+            <div id="details">
+                <a class="btn_social" href="mailto:jobsharaya@gmail.com"><i class="fas fa-at"></i></a>
+                <a class="btn_social" href="https://www.linkedin.com/in/haraya1001" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a class="btn_social" href="https://github.com/henfarhigh" target="_blank"><i class="fas fa-globe"></i></a>
+            </div>
+        </div>
+    </div>
+    <div id="footer">
+        Henry Araya Bogarin &nbsp;|&nbsp; jobsharaya@gmail.com &nbsp;|&nbsp;
+    </div>
+<script src="index.js" type="text/javascript"></script>
+</body>
+</html>
